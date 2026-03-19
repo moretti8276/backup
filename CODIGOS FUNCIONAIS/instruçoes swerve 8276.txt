@@ -1,0 +1,33 @@
+Manual de partida - swerve 8276
+
+1- robo é posicionado
+2- rodas sao todas posicionadas na posição 0
+3- ligar robo
+4- piloto aperta "BACK" no controle para que o robo confime que todas rodas estao em 0
+
+-----------------------------------------------------------------------------------------------------------
+
+MODULO --- PROPULSÃO --- ROTAÇÃO
+
+Frente esquerda - spark 1 --- spark 2
+Frente Direita -- spark 3 --- spark 4 
+Tras esquerda --- spark 5 --- spark 6 
+Tras direita ---- spark 7 --- spark 8 
+
+-----------------------------------------------------------------------------------------------------------
+
+MODULO --- CANAL A (DIO) --- CANAL B (DIO)
+
+Frente esquerda - 0 --- 1
+Frente Direita -- 2 --- 3
+Tras esquerda --- 4 --- 5
+Tras direita ---- 6 --- 7
+
+------------------------------------------------------------------------------------------------------------
+
+PINO DO CABO FLAT --- FUNÇÃO --- ONDE LIGAR NA ROBORIO
+
+Fio 1 ----------- negativo --------- negativo
+Fio 2 ----------- 5V --------------- pisitivo 
+Fio 3 ----------- canal A ---------- sinal do DIO 0
+Fio 4------------ canal B ---------- sinal do DIO 1
